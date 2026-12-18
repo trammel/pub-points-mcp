@@ -44,7 +44,7 @@
     "smoke": "node scripts/pack-smoke.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "amazon-cognito-identity-js": "6.3.22",
     "zod": "4.6.7"
   },
